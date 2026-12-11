@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f8f6; color: #142a22; font: 1rem/1.5 system-ui, sans-serif; }
+main { max-width: 44rem; margin: auto; padding: 1.25rem; }
+header, .acciones, nav { display: flex; gap: .65rem; align-items: center; flex-wrap: wrap; }
+header { justify-content: space-between; }
+h1 { font-size: 1.35rem; margin: 0; }
+label { display: block; font-weight: 650; margin-bottom: .3rem; }
+input, button { font: inherit; color: inherit; background: white; border: 1px solid #64786e; border-radius: .4rem; padding: .55rem .8rem; }
+input { width: 100%; margin-bottom: .65rem; }
+button { cursor: pointer; margin-bottom: .25rem; }
+button:disabled { cursor: default; opacity: .55; }
+.principal { background: #075e43; color: white; border-color: #075e43; }
+:focus-visible { outline: 3px solid #005fcc; outline-offset: 2px; }
+.cerrar { min-width: 2.75rem; font-size: 1.25rem; }
+ol { list-style: none; padding: 0; }
+.resultado { display: flex; gap: .7rem; width: 100%; text-align: left; overflow-wrap: anywhere; }
+.resultado strong { flex-shrink: 0; color: #075e43; }
+[hidden] { display: none; }

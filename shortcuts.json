@@ -1,0 +1,17 @@
+{
+  "actions": [
+    {
+      "id": "AbrirBuscador",
+      "type": "ExecuteFunction",
+      "name": "Abrir buscador mensual"
+    }
+  ],
+  "shortcuts": [
+    {
+      "action": "AbrirBuscador",
+      "key": {
+        "default": "Ctrl+Alt+B"
+      }
+    }
+  ]
+}

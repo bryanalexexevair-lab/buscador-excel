@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buscar en la hoja</title><link rel="stylesheet" href="estilo.css">
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<script defer src="buscar.js"></script>
+<main><header><h1>Buscar en la hoja</h1><button class="cerrar" id="cerrar" aria-label="Cerrar buscador" type="button">×</button></header>
+<p id="hoja"></p>
+<form id="formulario">
+<label for="texto">Buscar</label>
+<input id="texto" type="search" autocomplete="off" autofocus required placeholder="Nombre, cédula o texto">
+<div class="acciones"><button id="siguiente" class="principal" disabled>Buscar siguiente</button>
+<button id="todos" type="button" disabled>Buscar todo</button></div>
+</form>
+<p id="estado" role="status">Conectando con Excel…</p>
+<section aria-label="Coincidencias"><ol id="resultados"></ol>
+<nav id="navegacion" aria-label="Páginas de resultados" hidden><button id="anterior">Anterior</button><button id="mas">Más resultados</button></nav></section>
+</main></html>

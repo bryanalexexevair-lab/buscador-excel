@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0" xsi:type="TaskPaneApp">
+  <Id>23a05151-17cf-4784-957d-7b4929bc4bf1</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>Buscador mensual</ProviderName>
+  <DefaultLocale>es-ES</DefaultLocale>
+  <DisplayName DefaultValue="Buscador mensual"/>
+  <Description DefaultValue="Busca coincidencias de texto en la pestaña mensual activa."/>
+  <IconUrl DefaultValue="__BASE_URL__/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="__BASE_URL__/icon-80.png"/>
+  <SupportUrl DefaultValue="__BASE_URL__/"/>
+  <Hosts><Host Name="Workbook"/></Hosts>
+  <Requirements>
+    <Sets DefaultMinVersion="1.1">
+      <Set Name="ExcelApi" MinVersion="1.4"/>
+      <Set Name="SharedRuntime" MinVersion="1.1"/>
+      <Set Name="DialogApi" MinVersion="1.2"/>
+    </Sets>
+  </Requirements>
+  <DefaultSettings><SourceLocation DefaultValue="__BASE_URL__/panel.html"/></DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+  <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">
+    <Hosts><Host xsi:type="Workbook">
+      <Runtimes><Runtime resid="Panel.Url" lifetime="long"/></Runtimes>
+      <DesktopFormFactor>
+        <FunctionFile resid="Panel.Url"/>
+        <ExtensionPoint xsi:type="PrimaryCommandSurface">
+          <OfficeTab id="TabHome"><Group id="Buscador.Grupo">
+            <Label resid="Nombre"/>
+            <Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/><bt:Image size="80" resid="Icon.80"/></Icon>
+            <Control xsi:type="Button" id="Buscador.Panel">
+              <Label resid="Nombre"/>
+              <Supertip><Title resid="Nombre"/><Description resid="Descripcion"/></Supertip>
+              <Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/><bt:Image size="80" resid="Icon.80"/></Icon>
+              <Action xsi:type="ShowTaskpane"><TaskpaneId>BuscadorMensual</TaskpaneId><SourceLocation resid="Panel.Url"/></Action>
+            </Control>
+          </Group></OfficeTab>
+        </ExtensionPoint>
+      </DesktopFormFactor>
+    </Host></Hosts>
+    <Resources>
+      <bt:Images>
+        <bt:Image id="Icon.16" DefaultValue="__BASE_URL__/icon-16.png"/>
+        <bt:Image id="Icon.32" DefaultValue="__BASE_URL__/icon-32.png"/>
+        <bt:Image id="Icon.80" DefaultValue="__BASE_URL__/icon-80.png"/>
+      </bt:Images>
+      <bt:Urls><bt:Url id="Panel.Url" DefaultValue="__BASE_URL__/panel.html"/></bt:Urls>
+      <bt:ShortStrings><bt:String id="Nombre" DefaultValue="Buscador mensual"/></bt:ShortStrings>
+      <bt:LongStrings><bt:String id="Descripcion" DefaultValue="Activa la búsqueda en la pestaña del mes."/></bt:LongStrings>
+    </Resources>
+  </VersionOverrides>
+  <ExtendedOverrides Url="__BASE_URL__/shortcuts.json"/>
+</OfficeApp>
